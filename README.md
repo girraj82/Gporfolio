@@ -1,2 +1,3 @@
 # Gporfolio
-this is my porfolio
+
+A personal portfolio website built with HTML, CSS and JavaScript.
